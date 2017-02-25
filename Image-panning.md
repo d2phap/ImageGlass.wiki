@@ -1,4 +1,3 @@
-## v3.0
 - Hold and move left mouse button to pan the image
 - Pan by keyboard is **not supported**
 
