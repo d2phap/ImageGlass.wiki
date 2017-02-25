@@ -1,4 +1,4 @@
-## Current panning feature
+## v2.0
 - Hold and move left mouse button to pan the image
 - Pan by keyboard is **not supported**
 
@@ -6,7 +6,7 @@
 
 ***
 
-## The enhancement
+## v4.0
 - Allow user to pane by keyboard, mouse wheel.
 - Simplify pan for long website designs viewing in 1:1 scale.
 
