@@ -5,7 +5,7 @@
 
 ***
 
-## v4.0
+## Proposal for next version
 - Allow user to pane by keyboard, mouse wheel.
 - Simplify pan for long website designs viewing in 1:1 scale.
 
