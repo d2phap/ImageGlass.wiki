@@ -1,7 +1,9 @@
 Enlarging a picture in a sense that the details in the image became more visible and clear
 
-## Zoom in
+## Zoom in **_``[Implemented]``_**
 - Increase rapidly the magnification of the image.
+
+
 
 Menu location: `Main menu > Manipulation > Zoom in`
 
@@ -17,7 +19,7 @@ Use hotkeys:
 - `Numpad+`
 
 
-## Zoom out
+## Zoom out **_``[Implemented]``_**
 - Decrease rapidly the magnification of the image.
 
 Menu location: `Main menu > Manipulation > Zoom out`
@@ -46,7 +48,7 @@ Use hotkeys:
 - `0`
 
 
-## Lock zoom ratio
+## Lock zoom ratio **_``[Implemented]``_**
 - Save the current zoom ratio on the viewing image and apply it to the next image. 
 
 Menu location: `Main menu > Manipulation > Lock zoom ratio`
@@ -58,7 +60,7 @@ Use hotkey:
 - `Ctrl` + `L`
 
 
-## Zoom to fit
+## Zoom to fit **_``[Implemented]``_**
 - Requested by [Issue #80](https://github.com/d2phap/ImageGlass/issues/80)
 - Image will be scale the dimension to fit the viewer area
 
