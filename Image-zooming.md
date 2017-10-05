@@ -35,7 +35,7 @@ Use hotkeys:
 - `-`
 - `Numpad-`
 
-## View actual size
+## View actual size **_``[Implemented]``_**
 Display actual size of image, zoom ratio is 100%
 
 Menu location: `Main menu > Manipulation > View actual size`
