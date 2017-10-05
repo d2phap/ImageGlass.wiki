@@ -5,7 +5,7 @@
 
 ***
 
-## Proposal for next version
+## Status:  **_``[Proposal]``_**
 - Allow user to pane by keyboard, mouse wheel.
 - Simplify pan for long website designs viewing in 1:1 scale.
 
