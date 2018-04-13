@@ -5,14 +5,15 @@ Allows user to get color from the viewing image and convert color codes: HEX, RG
 Menu: `Main menu > Tools > Color picker`
 
 Hotkey:
-- `Ctrl` + `Shift` + `K`
+- `Ctrl` + `Shift` + `K` to toggle open/close the tool
+- `ESC` to close the tool
 
 Usage: 
 
 1. Open the color picker tool by hotkey or menu. 
 
   * The Color Picker window will always appear.
-  * The cursor will be changed to 'picker' icon.
+  * The cursor will be changed to 'cross' icon.
 
 2. Click on the viewing image to select color.
 
