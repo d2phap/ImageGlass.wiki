@@ -1,6 +1,6 @@
 Allows user to get color from the viewing image and convert color codes: HEX, RGB, CMYK, HSB, HSV.
 
-##  Status: **_``[Draft]``_**
+##  Status: **_``[Implemented]``_**
 
 Menu: `Main menu > Tools > Color picker`
 
