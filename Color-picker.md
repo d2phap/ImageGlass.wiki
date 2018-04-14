@@ -17,9 +17,8 @@ Usage:
 
 2. Click on the viewing image to select color.
 
-  * The color is saved to clipboard (optional) as default color code (defined by user).
   * The color & its code is shown in the Color Picker window and automatically converted to all codes.
-  * User can copy every color code by clicking on the corresponding button.
+  * User can copy every color code by clicking and copying the code of the corresponding text box.
 
 3. Close Color Picker window to close the tool
 
