@@ -18,7 +18,7 @@ Usage:
 2. Click on the viewing image to select color.
 
   * The color & its code is shown in the Color Picker window and automatically converted to all codes.
-  * User can copy every color code by clicking and copying the code of the corresponding text box.
+  * User can copy the code by clicking and copying selected text of the corresponding text box.
 
 3. Close Color Picker window to close the tool
 
