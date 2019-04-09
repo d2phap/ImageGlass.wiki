@@ -8,13 +8,13 @@ Please see the list of Functionalities in the right sidebar.
 
 ### Frequently Asked Questions (FAQ)
 
-[Supporting new file types|Add new file extensions]
+[[Supporting new file types|Add new file extensions]]
 
 ### Contributor Guidelines
 
 If you're interested in coding ImageGlass and making pull requests, please follow our development guidelines!
 
-[Coding Style|Coding Style]
+[[Development Guidelines|Development Guidelines]]
 
 
 
