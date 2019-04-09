@@ -2,13 +2,17 @@
 
 This place is to show some of ``Functional Specifications`` and their ``implementation status``.
 
-Please see the list of Functionalities in the right sidebar.
+[[Color Picker|Color Picker]]
+[[Image panning|Image Panning]]
+[[Image zooming|Image zooming]]
+[[Zoom Modes|Zoom Modes]]
 
-**``Pull Request``** is most welcome!
+A **``Pull Request``** is most welcome!
 
 ### Frequently Asked Questions (FAQ)
 
 [[Supporting new file types|Add new file extensions]]
+[[Install issues|Some 5.5 Installation Notes ("Can't skip initial wizard")]]
 
 ### Contributor Guidelines
 
