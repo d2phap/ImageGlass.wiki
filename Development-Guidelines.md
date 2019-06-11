@@ -9,3 +9,5 @@ This page attempts to document some of the project coding standards.  This isn't
 [Don't use partial classes](https://github.com/d2phap/ImageGlass/wiki/Don't-use-partial---split-classes)
 
 [Use issue number in commit message](https://github.com/d2phap/ImageGlass/wiki/Reference-issue-%23-on-commit)
+
+[Adding new user-visible text](Adding-Text-for-Translation)
