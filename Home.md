@@ -14,6 +14,7 @@ A **``Pull Request``** is most welcome!
 * [[Supporting new file types|Add new file extensions]]
 * [[Install issues|Some 5.5 Installation Notes ("Can't skip initial wizard")]]
 * [[Set up an image editor|Configure Image Editor]]
+* [[What is Image Booster?|What is Image Booster]]
 
 ### Contributor Guidelines
 
