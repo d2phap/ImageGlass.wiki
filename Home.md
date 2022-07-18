@@ -15,7 +15,7 @@ A **``Pull Request``** is most welcome!
 * [[Install issues|Some 5.5 Installation Notes ("Can't skip initial wizard")]]
 * [[Set up an image editor|Configure Image Editor]]
 * [[What is Image Booster?|https://github.com/d2phap/ImageGlass/wiki/What-is-Image-Booster%3F]]
-* [[Slideshow in Windowed Mode|Slideshow in Windowed Mode]]
+* [[Slideshow and windowed modes|Slideshow and window modes]]
 
 ### Contributor Guidelines
 
